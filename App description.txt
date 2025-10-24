@@ -1,0 +1,44 @@
+//App description
+short description 
+Track and manage product expiry dates locally — stay organized and waste less.
+***********************************************************************
+long description
+*************************************
+Expiry Monitor helps you easily track your products’ expiry dates - whether food, medicine, or cosmetics - all in one simple place.
+
+Add products with details such as name, category, photo, manufacture date, expiry date, description, and quantity. The app automatically notifies you when an item has expired and shows the number of days remaining before expiry, helping you take timely action and reduce waste.
+
+🔹 Key Features
+• Add, edit, or delete products anytime
+• Smart notifications for expired items
+• View days remaining until expiry
+• Works completely offline - no account or internet needed
+• Data stored securely on your device only
+• Clean, simple, and privacy-focused design
+
+🔐 Your Data Stays Private
+No cloud, no tracking - all data stays on your device.
+Offline access means full privacy, security, and reliability.
+
+
+***************************************************************
+
+
+Release Notes (v1.0.0)
+
+Welcome to Expiry Monitor!
+Your personal offline tool for tracking product expiry dates.
+
+✨ What’s New:
+
+- Add, edit, and delete items with photos and expiry details
+
+- Automatic expiry reminders and local notifications
+
+-Manage products by category (Food, Medicine, Cosmetics, etc.)
+
+- Works completely offline — no sign-in or internet required
+
+- Modern and easy-to-use design
+
+Keep your storage organized and waste less with Expiry Monitor 🚀
